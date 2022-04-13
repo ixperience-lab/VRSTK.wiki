@@ -4,6 +4,7 @@ Stellen Sie vor der Installation des Toolkits sicher, dass die folgenden Unity-P
 - Input System
 - XR Plugin Management
 - XR Interaction Toolkit
+
 Daraufhin setzen Sie in den Project-Settings, die folgenden Eigenschaften:
 - Player
     - Other Settings
