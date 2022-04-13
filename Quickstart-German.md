@@ -27,6 +27,7 @@ Anschließend importieren Sie das VRSTK-Unity-Package, indem Sie im Asset-Browse
         - EyeTracking
         - EMotivCortex
 
+### VRSTK-Einstellungen
 Nach dem Package-Import finden Sie in Ihrem Projekt den _„VRSTK“_ Ordner, in welchem sich Skripte, Presets, ActionAssets und Prefabs befinden, die Sie für verschiedene Funktionen nutzen können. Um die Controller eines HMDs mit OpenXR zu verwenden, wurden eigens dafür Preset angelegt, diese müssen nach dem Import aktiviert werden. Zu finden sind Sie in dem folgendem Assets-Ordner _„VRSTK/Scripts/VRIntegreation“_. Es wurde sowohl für den Rechten- als auch für den Linken-Controller eins angelegt, mit den folgenden Bezeichnungen:
 
 - LeftController
@@ -55,7 +56,7 @@ Das Basispacket beinhaltet die folgenden Szenen:
 - LocomotionTracking
     - Als Beispiel für Bewegungen und Tracking von Bewegungen
 
-### Festlegen der Einstellungen
+### Einstellungen für die Persistierung der Trackingdaten
 Nachdem Sie das Package importiert haben und alle nötigen Voraussetzungen vorgenommen haben, sollten Sie zunächst die Einstellungen des Toolkits an Ihre Bedürfnisse anpassen. Die Einstellungen sind im Resources-Ordner unter dem Namen _„Settings“_ zu finden. Hier können Sie verschiedene Einstellungen, wie den Speicherort für die generierten JSON-Dateien, auswählen. Falls keine Änderungen der Einstellung vorgenommen werden, so haben die Einstellungen wie zum Beispiel, _„Json Path“_ einen Default wert. Viele Interface Elemente sind mit Tooltips ausgestattet, die weitere Informationen zu deren Funktion bieten. Hierzu können Sie einfach die Maus über das entsprechende Element halten.
 
 ![image](https://user-images.githubusercontent.com/57088396/163159489-6c0ac807-7102-4ca2-bd7f-e7fb04111dc4.png)
