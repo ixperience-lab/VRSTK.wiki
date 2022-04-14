@@ -33,3 +33,28 @@ Anschließend können die speziellen Einstellungen vorgenommen werden, wenn dies
 
 Die Kalibrierung muss pro Anwender durchgeführt werden, damit ein Präzises Tracking ermöglicht werden kann. Auf dem folgenden Link wird dies detaillierter Beschrieben:
 - https://developer.vive.com/us/support/sdk/category_howto/how-to-calibrate-eye-tracking.html
+
+# Oculus HMDs
+Oculus HMDs benötigten die Installation der Oculus-App. Diese Sollte immer auf der neuesten/aktuellsten Version sein, damit auch keine unerwünschten Nebeneffekte bei der Verwendung mit OpenXR auftreten. 
+
+## Allgemeine Unity-Einstellungen
+Nach dem die notwendigen Pakete (OpenXR usw.) installiert worden sind, müssen in Unity unter _"Project Settings"_ die folgenden Einstellungen vorgenommen werden:
+- XR Plug-in Management
+    - Interaction Profiles (Mono-Runtime)
+        - _"Eye Gaze Interaction Profile"_
+        - _"Oculus Touch Controller Profile"_
+    - OpenXR Feature Groups (Mono-Runtime)
+        - Runtime Debugger = _"True"_
+    - Interaction Profiles (Android-Runtime)
+        - _"Eye Gaze Interaction Profile"_
+        - _"Oculus Touch Controller Profile"_
+    - OpenXR Feature Groups (Android-Runtime)
+        - Runtime Debugger = _"True"_
+
+Falls Debugging mit Unity benötigt wird muss das HMD mit einem USB-Link-Kabel gekoppelt werden.
+
+## Oculus quest 2
+Für das verwenden eines Oculus HMDs muss in der Oculus-App in den -"General"_-Settings die OpenXR-Runtime auf Oculus gesetzt werden. Dies entkoppelt auch jedweilige Verbindungen zu anderen VR-HMD-Runtimes, wie z.B. Steam-VR.
+
+![grafik](https://user-images.githubusercontent.com/57088396/163336746-0f05bfa9-916d-40f4-b649-0461d55da64f.png)
+*OpenXR-Rutime auf Oculus setzen*
