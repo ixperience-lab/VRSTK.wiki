@@ -56,7 +56,7 @@ Das Basispacket beinhaltet die folgenden Szenen:
 - LocomotionTracking
     - Als Beispiel für Bewegungen und Tracking von Bewegungen
 
-### Einstellungen für die Persistierung der Trackingdaten
+### Einstellungen für das Persistieren der Trackingdaten
 Nachdem Sie das Package importiert haben und alle nötigen Voraussetzungen vorgenommen haben, sollten Sie zunächst die Einstellungen des Toolkits an Ihre Bedürfnisse anpassen. Die Einstellungen sind im Resources-Ordner unter dem Namen _„Settings“_ zu finden. Hier können Sie verschiedene Einstellungen, wie den Speicherort für die generierten JSON-Dateien, auswählen. Falls keine Änderungen der Einstellung vorgenommen werden, so haben die Einstellungen wie zum Beispiel, _„Json Path“_ einen Default wert. Viele Interface Elemente sind mit Tooltips ausgestattet, die weitere Informationen zu deren Funktion bieten. Hierzu können Sie einfach die Maus über das entsprechende Element halten.
 
 ![image](https://user-images.githubusercontent.com/57088396/163159489-6c0ac807-7102-4ca2-bd7f-e7fb04111dc4.png)
