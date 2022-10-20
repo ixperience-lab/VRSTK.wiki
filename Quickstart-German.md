@@ -1,9 +1,9 @@
 ### Installation
 Stellen Sie vor der Installation des Toolkits sicher, dass die folgenden Unity-Packages installiert sind:
-- OpenXR Plugin
-- Input System
-- XR Plugin Management
-- XR Interaction Toolkit
+- OpenXR Plugin min. Version 1.3.1
+- Input System min. Version 1.3.0
+- XR Plugin Management min. Version 4.2.x
+- XR Interaction Toolkit min. Version 2.2.0
 
 Daraufhin setzen Sie in den Project-Settings, die folgenden Eigenschaften:
 - Player
