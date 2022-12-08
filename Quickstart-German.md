@@ -20,12 +20,13 @@ Daraufhin setzen Sie in den Project-Settings, die folgenden Eigenschaften:
 ![image](https://user-images.githubusercontent.com/57088396/163157653-5ff6ad8c-36e8-4514-a170-d6fffbc79bb5.png)
 *Beispiel einer möglichen OpenXR-Plugin Einstellung*
 
-Anschließend importieren Sie das VRSTK-Unity-Package, indem Sie im Asset-Browser _„Import Package“_ wählen und hier das VRSTK-Unity-Package auswählen. Das VRSTK-Unity-Package enthält nur die Basisimplementierungen wie z.B. Tracking, Playback usw. Um andere Funktionalitäten zu verwenden wie EyeTracking oder EMotiv-Cortex müssen die Subpackages mit Importiert werden. Somit besteht das VRSTK und seinen Plugins aus den folgenden Packages:
+Anschließend importieren Sie das VRSTK-Unity-Package, indem Sie im Asset-Browser _„Import Package“_ wählen und hier das VRSTK-Unity-Package auswählen. Das VRSTK-Unity-Package enthält nur die Basisimplementierungen wie z.B. Tracking, Playback usw. Um andere Funktionalitäten zu verwenden wie EyeTracking, EMotiv-Cortex oder Multiplayer müssen die Subpackages importiert werden. Somit besteht das VRSTK und seinen Plugins aus den folgenden Packages:
 
 - VRSTK
     - Plugins
         - EyeTracking
         - EMotivCortex
+        - VRSTK_Multiplayer
 
 ### VRSTK-Einstellungen
 Nach dem Package-Import finden Sie in Ihrem Projekt den _„VRSTK“_ Ordner, in welchem sich Skripte, Presets, ActionAssets und Prefabs befinden, die Sie für verschiedene Funktionen nutzen können. Um die Controller eines HMDs mit OpenXR zu verwenden, wurden eigens dafür Preset angelegt, diese müssen nach dem Import aktiviert werden. Zu finden sind Sie in dem folgendem Assets-Ordner _„VRSTK/Scripts/VRIntegreation“_. Es wurde sowohl für den Rechten- als auch für den Linken-Controller eins angelegt, mit den folgenden Bezeichnungen:
@@ -164,3 +165,17 @@ Für HMDs ohne Eye-Tracking Funktionalität ist eine Gaze Tracking Option vorhan
     - ".\\" Root-Verzeichnis vom VRSTK-Repository
     - Version 1.3.1.0
     - URL zum Download (HTC Account muss vorhanden sein): https://hub.vive.com/en-US/download
+
+### Multiplayer
+
+1. Installieren Sie die erforderlichen Multiplayer Pakete:
+    - [Networking with Mirror](https://assetstore.unity.com/packages/tools/network/mirror-129321)
+    - [Avatars via ReadyPlayerMe](https://docs.readyplayer.me/ready-player-me/integration-guides/unity-sdk/unity-sdk-download)
+        - Entfernen Sie die Datei \Assets\Plugins\Newtonsoft Json\Newtonsoft.Json.dll
+2. Importieren Sie das Paket VRSTK_Multiplayer.unitypackage aus dem Ordner VRSTK/Plugins/
+3. Öffnen Sie die Szene "MultiplayerTracking"
+4. Öffnen Sie Port 7777 und stellen Sie sicher dass Ihr Computer aus dem Netzwerk erreichbar ist.
+5. Tragen Sie Ihre IP im Gameobject "NetworkManagerVRSTK" ein.
+6. Erstellen Sie einen Build für den 2. Spieler.
+7. Starten Sie Spieler 1 mit dem PlayMode im UnityEditor
+8. Starten Sie den Build für Spieler 2 auf einem anderen Computer. Dieser versucht automatisch eine Verbindung zu der im NetworkManagerVRSTK eingetragenen IP herzustellen.
