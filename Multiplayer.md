@@ -2,7 +2,7 @@
     - [Networking with Mirror](https://assetstore.unity.com/packages/tools/network/mirror-129321)
     - [Avatars via ReadyPlayerMe](https://docs.readyplayer.me/ready-player-me/integration-guides/unity-sdk/unity-sdk-download)
         - Falls Newtonsoft.Json.dll Fehler auftreten (nur bei manchen Versionen): Entfernen Sie die Datei \Assets\Plugins\Newtonsoft Json\Newtonsoft.Json.dll
-2. Importieren Sie die Erweiterung VRSTK/Plugins/VRSTK_Multiplayer.unitypackage
+2. Importieren Sie die Erweiterung **/VRSTK/Plugins/VRSTK_Multiplayer.unitypackage**
 3. Öffnen Sie die Szene **MultiplayerTracking**
 4. Öffnen Sie **Port 7777** und stellen Sie sicher dass Ihr Computer aus dem Netzwerk erreichbar ist.
 5. Tragen Sie Ihre IP im Gameobject **NetworkManagerVRSTK** ein.
