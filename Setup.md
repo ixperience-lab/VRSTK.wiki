@@ -27,16 +27,50 @@ These are the following basic features:
 	- Templates with R
 
 # Extensions
+The extension packages can be used to access specific implemented tracking extensions as needed.
 
 ## AutomaticDataAnalysis
 
 ## BitalinoTracking
 
+Features:
+- Tracking of various elements
+	- EDA 
+	- ECG 
+- Analysis
+	- Templates with R
+	- Templates with Python
+
 ## EMOTIVCortexTracking
+
+Features:
+- Tracking of various elements
+	- EEG 
+- Analysis
+	- Templates with R
+	- Templates with Python
 
 ## EyeTracking
 
+Features:
+- Tracking of various elements
+	- Eye
+		- Position
+- Analysis
+	- Templates with R
+
 ## EyeTrackingScanPath
+
+Features:
+- Tracking of various elements
+	- Eye
+		- Position
+		- Pupillometry
+		- Saccades
+		- Fixations
+- Analysis
+	- Templates with R
+	- Templates with Python
 
 ## VRQuestionnaireToolkit
 
