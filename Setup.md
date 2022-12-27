@@ -31,6 +31,21 @@ The extension packages can be used to access specific implemented tracking exten
 
 ## AutomaticDataAnalysis
 
+Features:
+- Tracking
+	- Participant movement
+	- Gaze 
+        - Eye 
+	- EEG 
+	- EDA 
+	- ECG 
+	- GameObjects
+	- Questionnaires
+- Analysis
+	- Templates with R
+	- Templates with Python
+	- Vilidity score 
+
 ## BitalinoTracking
 
 Features:
@@ -92,3 +107,10 @@ Features:
 		- Position
 
 ## VRSTK_Multiplayer
+
+Features:
+- Tracking
+	- Participant movement
+	- GameObjects	
+- Multiplayer
+	- Embodiment
