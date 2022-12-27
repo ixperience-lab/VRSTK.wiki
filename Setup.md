@@ -17,7 +17,7 @@ These are the following basic features:
 - Setup and Control
 	- Structuring study phases and conditions
 	- Live input and control for the operator with custom interfaces
-- Tracking of various elements
+- Tracking
 	- Participant movement
 	- Gaze 
 	- GameObjects
@@ -34,7 +34,7 @@ The extension packages can be used to access specific implemented tracking exten
 ## BitalinoTracking
 
 Features:
-- Tracking of various elements
+- Tracking
 	- EDA 
 	- ECG 
 - Analysis
@@ -44,7 +44,7 @@ Features:
 ## EMOTIVCortexTracking
 
 Features:
-- Tracking of various elements
+- Tracking
 	- EEG 
 - Analysis
 	- Templates with R
@@ -53,7 +53,7 @@ Features:
 ## EyeTracking
 
 Features:
-- Tracking of various elements
+- Tracking
 	- Eye
 		- Position
 - Analysis
@@ -62,7 +62,7 @@ Features:
 ## EyeTrackingScanPath
 
 Features:
-- Tracking of various elements
+- Tracking
 	- Eye
 		- Position
 		- Pupillometry
@@ -74,6 +74,21 @@ Features:
 
 ## VRQuestionnaireToolkit
 
+Features:
+- Tracking
+	- Questionnaires
+- Analysis
+	- Templates with R
+	- Templates with Python
+	- Vilidity score
+
 ## EyeTrackingLocomotionTracking
+
+Features:
+- Tracking
+	- Participant movement
+	- Gaze 
+        - Eye
+		- Position
 
 ## VRSTK_Multiplayer
