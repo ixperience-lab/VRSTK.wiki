@@ -28,7 +28,7 @@ The VRSTK Unity package contains only the basic implementations like tracking, p
 
 
 ### VRSTK Settings
-After the package import, you will find the _"VRSTK"_ folder in your project, which contains scripts, presets, action assets and prefabs that you can use for various functions. In order to use the controllers of an HMD with OpenXR, presets have been created specifically for this purpose, these must be activated after the import. They can be found in the following assets folder _"VRSTK/Scripts/VRIntegreation"_. One preset was created for the right and one for the left controller, with the following names:
+After the package import, you will find the _"VRSTK"_ folder in your project, which contains scripts, presets, action assets and prefabs that you can use for various functions. In order to use the controllers of an HMD with OpenXR, presets have been created specifically for this purpose, these must be activated after the import. They can be found in the following assets folder _"VRSTK/Scripts/VRIntegration"_. One preset was created for the right and one for the left controller, with the following names:
 - LeftController
 - RightController
 
