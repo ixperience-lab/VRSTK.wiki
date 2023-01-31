@@ -20,10 +20,10 @@ Daraufhin setzen Sie in den Project-Settings, die folgenden Eigenschaften:
 ![image](https://user-images.githubusercontent.com/57088396/163157653-5ff6ad8c-36e8-4514-a170-d6fffbc79bb5.png)
 *Beispiel einer möglichen OpenXR-Plugin Einstellung*
 
-Anschließend importieren Sie das VRSTK-Unity-Package, indem Sie im Asset-Browser _„Import Package“_ wählen und hier das VRSTK-Unity-Package auswählen. Das VRSTK-Unity-Package enthält nur die Basisimplementierungen wie z.B. Tracking, Playback usw. Um andere Funktionalitäten zu verwenden wie EyeTracking, EMotiv-Cortex oder Multiplayer müssen die Subpackages importiert werden. Somit besteht das VRSTK und seinen Plugins aus den folgenden Packages:
+Anschließend importieren Sie das VRSTK-Unity-Package, indem Sie im Asset-Browser _„Import Package“_ wählen und hier das VRSTK-Unity-Package auswählen. Das VRSTK-Unity-Package enthält nur die Basisimplementierungen wie z.B. Tracking, Playback usw. Um andere Funktionalitäten zu verwenden wie EyeTracking, EMotiv-Cortex oder Multiplayer müssen die Subpackages aus dem Release importiert werden. Somit besteht das VRSTK aus den folgenden Packages:
 
 - VRSTK
-    - Plugins
+    - Extensions
         - EyeTracking
         - EMotivCortex
         - VRSTK_Multiplayer
