@@ -19,11 +19,13 @@ Then, in the Project settings, set the following properties:
 
 ![image](https://user-images.githubusercontent.com/57088396/164008423-c572b422-6a9d-461e-b7a1-6ad0b8d45c63.png)
 
-The VRSTK Unity package contains only the basic implementations like tracking, playback, etc. To use other functionalities like eye tracking or EEG support (Emotiv) the subpackages must be imported. VRSTK and its plugins consists of the following packages:
+The VRSTK Unity package contains only the basic implementations like tracking, playback, etc. To use other functionalities like eye tracking or EEG support (Emotiv) the subpackages must be imported from the release. The VRSTK consists of the following packages:
 - VRSTK
-    - Plugins
+    - Extensions
         - EyeTracking
         - EMotivCortex
+        - VRSTK_Multiplayer
+
 
 ### VRSTK Settings
 After the package import, you will find the _"VRSTK"_ folder in your project, which contains scripts, presets, action assets and prefabs that you can use for various functions. In order to use the controllers of an HMD with OpenXR, presets have been created specifically for this purpose, these must be activated after the import. They can be found in the following assets folder _"VRSTK/Scripts/VRIntegreation"_. One preset was created for the right and one for the left controller, with the following names:
