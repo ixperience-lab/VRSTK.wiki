@@ -29,7 +29,7 @@ Anschließend importieren Sie das VRSTK-Unity-Package, indem Sie im Asset-Browse
         - VRSTK_Multiplayer
 
 ### VRSTK-Einstellungen
-Nach dem Package-Import finden Sie in Ihrem Projekt den _„VRSTK“_ Ordner, in welchem sich Skripte, Presets, ActionAssets und Prefabs befinden, die Sie für verschiedene Funktionen nutzen können. Um die Controller eines HMDs mit OpenXR zu verwenden, wurden eigens dafür Preset angelegt, diese müssen nach dem Import aktiviert werden. Zu finden sind Sie in dem folgendem Assets-Ordner _„VRSTK/Scripts/VRIntegreation“_. Es wurde sowohl für den Rechten- als auch für den Linken-Controller eins angelegt, mit den folgenden Bezeichnungen:
+Nach dem Package-Import finden Sie in Ihrem Projekt den _„VRSTK“_ Ordner, in welchem sich Skripte, Presets, ActionAssets und Prefabs befinden, die Sie für verschiedene Funktionen nutzen können. Um die Controller eines HMDs mit OpenXR zu verwenden, wurden eigens dafür Preset angelegt, diese müssen nach dem Import aktiviert werden. Zu finden sind Sie in dem folgendem Assets-Ordner _„VRSTK/Scripts/VRIntegration“_. Es wurde sowohl für den Rechten- als auch für den Linken-Controller eins angelegt, mit den folgenden Bezeichnungen:
 
 - LeftController
 - RightController
