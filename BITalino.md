@@ -1,4 +1,5 @@
-# Electrodermal activity (EDA)
+W.i.P
+<!---- # Electrodermal activity (EDA) 
 
 # Electrocardiography (ECG, EKG)
 
@@ -6,4 +7,4 @@
 
 ## Frequenz domain
 
-## None parmetric Features
+## None parmetric Features ---->
