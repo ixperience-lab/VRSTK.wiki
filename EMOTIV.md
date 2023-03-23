@@ -20,3 +20,6 @@ It makes sense to use the [Emotiv documentation](https://emotiv.gitbook.io/corte
 
 # Electroencephalography (EEG)
 With the use of the prefab, different streams can be activated with the use checkboxes in the Inpector view, which then send evaluated and, if available, raw EEG data. It is also possible to query the status of the headset. The individual streams are sent in different cycles, because some of tem must first be evaluated or preprocessed.
+
+# VRSTK Emotiv Package
+In order to use the described features in VRSTK, the Unity package provided by VRSTK must be installed, as with all other plugins and extensions. This can be found in the [VRSTK package file](https://github.com/ixperience-lab/VRSTK/releases) under the "./Extensions" folder and is called EMotivCortexTracking.unitypackage. This can be added in the Unity Editor under the "Assats" menu with the "Import Package" submenu in the "CustomPackage" dialogue.
