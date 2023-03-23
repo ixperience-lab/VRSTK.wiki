@@ -25,4 +25,4 @@ This version of the Uncanny Valley Questionnaire is only available in German!
 Regard to the Uncanny Valley Questionnaire, a translation into an existing questionnaire (Simulator Sickness Questionnaire) was also carried out. This adds another questionnaire to the VRQuestionnaireToolkit. 
 
 ## Validity score
-WiP
+W.i.P
