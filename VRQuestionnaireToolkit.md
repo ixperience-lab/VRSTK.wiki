@@ -1,11 +1,11 @@
-# In-VR-Qeustionnaire
-To use this toolkit with VRSTK functions, the VRSTK-Questionnaire-Unity package must be installed. This installs a sample scene and some scripts that are necessary for using the toolkit. After the installation of the Unity package, the installation of the VRQuestionnaireToolkit follows. After that, a few steps are necessary to equip it with the VRSTK feature set. These are discussed in more detail in the following subchapters.
+# In-VR-Questionnaire
+To use the [VRQuestionnaireToolkit](https://github.com/MartinFk/VRQuestionnaireToolkit) with VRSTK functionalities, the VRSTK-Questionnaire-Unity package must be installed from the current release. This installs a sample scene and scripts that are necessary for using the toolkit. After the installation of the Unity package, the installation of the VRQuestionnaireToolkit follows. After that, a few steps are necessary to equip it with the VRSTK feature set. These are described in more detail in the following subchapters.
 
 ## VRSTK-Questionnaire-Unity package installation
-The package must be downloaded from the [Github](https://github.com/ixperience-lab/VRSTK/releases/tag/v1.0.0) page and unpacked. Then the "VRQuestionnaireToolkit.unitypackage" can be installed in Unity under "Asset/Import Packages/Custom Packages", this Unity package is located in the unpacked directory under "Extensions". When importing the package, please provide "always import All" to avoid possible conflicts.
+The package must be downloaded from the [Github](https://github.com/ixperience-lab/VRSTK/releases/tag/v1.0.0) page and unpacked. Then the "VRQuestionnaireToolkit.unitypackage" can be installed in Unity and is located in the unpacked directory under "Extensions". When importing the package, check "always import All" to avoid possible conflicts.
 
 ## VRQuestionnaireToolkit package installation
-After installing the VRSTK questionnaire package, the original [VRQuestionnaireToolkit](https://github.com/MartinFk/VRQuestionnaireToolkit/releases/tag/v1.4.1) must be installed. For this purpose, the package must be installed via the Unity custom package interface as mentioned in the previous chapter.
+After installing the VRSTK questionnaire package, the original [VRQuestionnaireToolkit](https://github.com/MartinFk/VRQuestionnaireToolkit/releases/tag/v1.4.1) must be installed.
 
 After the installation of the VRQuestionnaireToolkit, some important steps are necessary so that the functionalities of the VRSTK can be used with the toolkit: 
 
