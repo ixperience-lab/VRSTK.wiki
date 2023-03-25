@@ -1,5 +1,5 @@
 ### Installation
-Before installing the toolkit, make sure that the following Unity-Packages are installed:
+Before installing the VRSTK, make sure that the following Unity-Packages are installed:
 - OpenXR Plugin min. version 1.3.1
 - Input System min. version 1.3.0
 - XR Plugin Management min. version 4.2.x
@@ -19,13 +19,18 @@ Then, in the Project settings, set the following properties:
 
 ![image](https://user-images.githubusercontent.com/57088396/164008423-c572b422-6a9d-461e-b7a1-6ad0b8d45c63.png)
 
-The VRSTK Unity package contains only the basic implementations like tracking, playback, etc. To use other functionalities like eye tracking or EEG support (Emotiv) the subpackages must be imported from the release. The VRSTK consists of the following packages:
-- VRSTK
+The VRSTK Unity package contains only the basic functionalities like tracking, playback, etc. To use more specific functionalities like eye tracking or EEG support (Emotiv), the subpackages must be imported from the Extensions folder in the release. The release consists of the following packages:
+- VRSTK_packages
+    - **VRSTK.unitypackage**
     - Extensions
-        - EyeTracking
-        - EMotivCortex
-        - VRSTK_Multiplayer
-
+        - AutomaticDataAnalysis.unitypackage
+        - BitalinoTracking.unitypackage
+        - EmotivCortexTracking.unitypackage
+        - EyeTracking.unitypackage
+        - EyeTrackingLocomotionTrackingHeatmap.unitypackage
+        - EyeTrackingScanPath.unitypackage
+        - VRQuestionnaireToolkit.unitypackage
+        - VRSTK_Multiplayer.unitypackage
 
 ### VRSTK Settings
 After the package import, you will find the _"VRSTK"_ folder in your project, which contains scripts, presets, action assets and prefabs that you can use for various functions. In order to use the controllers of an HMD with OpenXR, presets have been created specifically for this purpose, these must be activated after the import. They can be found in the following assets folder _"VRSTK/Scripts/VRIntegration"_. One preset was created for the right and one for the left controller, with the following names:
