@@ -1,27 +1,26 @@
 ## Setup
-> **_Achtung:_** In V1.0.0 unterstützt das VRSTK nur 2 in-VR Teilnehmende. Mehrere Teilnehmende kommen in V1.1.0
+> In V1.0.0, the VRSTK supports only 2 in-VR participants. Multiple participants will be available in V1.1.0. 1.
 
-1. Installieren Sie die erforderlichen Multiplayer Pakete:
+1. install the required multiplayer packages:
     - [Networking with Mirror](https://assetstore.unity.com/packages/tools/network/mirror-129321)
     - [Avatars via ReadyPlayerMe](https://docs.readyplayer.me/ready-player-me/integration-guides/unity-sdk/unity-sdk-download)
-        - Falls Newtonsoft.Json.dll Fehler auftreten (nur bei manchen Versionen): Entfernen Sie die Datei \Assets\Plugins\Newtonsoft Json\Newtonsoft.Json.dll
-2. Importieren Sie die Erweiterung **/VRSTK/Plugins/VRSTK_Multiplayer.unitypackage**
-3. Öffnen Sie die Szene **MultiplayerTracking**
-6. Erstellen Sie einen Build für den 2. Spieler.
+2. import the extension **/VRSTK/Plugins/VRSTK_Multiplayer.unitypackage**.
+3. open the **MultiplayerTracking** scene
+6. create a build for the 2nd player.
 
 ### Server
-4. Öffnen Sie **Port 7777** und stellen Sie sicher dass Ihr Computer aus dem Netzwerk erreichbar ist.
-5. Tragen Sie Ihre IP im Gameobject **NetworkManagerVRSTK** ein.
-7. Starten Sie Spieler 1 mit dem PlayMode im UnityEditor
+4. open **Port 7777** on the computer where you run Unity with the VRSTK. This computer will act as the server, make sure that it is reachable from the network.
+5. enter your computer's IP in the gameobject **NetworkManagerVRSTK**. 7.
+7. start player 1 with the PlayMode in the UnityEditor
 
 ### Client
-8. Starten Sie den Build für Spieler 2 auf einem anderen Computer. Dieser versucht automatisch eine Verbindung zu der im NetworkManagerVRSTK eingetragenen IP herzustellen.
+8. start the build for player 2 on another computer. This will automatically try to connect to the IP entered in the NetworkManagerVRSTK on start of the application.
 
 
-## Avatare wechseln
-> **_Achtung:_** In V1.0.0 haben Versuchleitende und Teilnehmende den gleichen Avatar. Unterschiedliche Avatare kommen in V1.1.0
-- Im Menüreiter _Ready Player Me_ - _Settings_ "Use Hands" aktivieren
-- Neuen Avatar in Unity laden via Menüreiter _Ready Player Me_ - _Avatar Loader_ - _Load Avatar into the Current Scene_
-- Der neue Avatar befindet sich jetzt in _/Assets/Avatars/Name/Name.glb_
-- Das Prefab _/VRSTK/Plugins/VRSTK_Multiplayer/MultiplayerPrefabs/Player.prefab_ beinhaltet ein GameObject "Renderer_Avatar". Hier das Mesh und das Material des neuen Avatars einfügen.
-- Auch Mesh und Material in den Szenen GameObjects _Player1Tracker/ReplayAvatar1/Renderer_Avatar_ und _Player2Tracker/ReplayAvatar2/Renderer_Avatar_ austauschen.
+## Change avatars
+**_Caution:_** In the example scene, the experimenters and participants have the same avatar. An easy way to load custom avatars will be available in V1.1.0.
+- Activate "Use Hands" in the _Ready Player Me_ - _Settings_ menu tab.
+- Load a new avatar into Unity via the _Ready Player Me_ - _Avatar Loader_ - _Load Avatar into the Current Scene_ menu tab.
+- The new avatar is now located in _/Assets/Avatars/Name/Name.glb_.
+- The prefab _/VRSTK/Plugins/VRSTK_Multiplayer/MultiplayerPrefabs/Player.prefab_ contains a GameObject "Renderer_Avatar". Insert the mesh and the material of the new avatar here.
+- Also exchange mesh and material in the GameObjects _Player1Tracker/ReplayAvatar1/Renderer_Avatar_ and _Player2Tracker/ReplayAvatar2/Renderer_Avatar_ scenes.
