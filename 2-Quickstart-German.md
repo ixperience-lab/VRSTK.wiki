@@ -22,11 +22,17 @@ Daraufhin setzen Sie in den Project-Settings, die folgenden Eigenschaften:
 
 Anschließend importieren Sie das VRSTK-Unity-Package, indem Sie im Asset-Browser _„Import Package“_ wählen und hier das VRSTK-Unity-Package auswählen. Das VRSTK-Unity-Package enthält nur die Basisimplementierungen wie z.B. Tracking, Playback usw. Um andere Funktionalitäten zu verwenden wie EyeTracking, EMotiv-Cortex oder Multiplayer müssen die Subpackages aus dem Release importiert werden. Somit besteht das VRSTK aus den folgenden Packages:
 
-- VRSTK
+- VRSTK_packages
+    - **VRSTK.unitypackage**
     - Extensions
-        - EyeTracking
-        - EMotivCortex
-        - VRSTK_Multiplayer
+        - AutomaticDataAnalysis.unitypackage
+        - BitalinoTracking.unitypackage
+        - EmotivCortexTracking.unitypackage
+        - EyeTracking.unitypackage
+        - EyeTrackingLocomotionTrackingHeatmap.unitypackage
+        - EyeTrackingScanPath.unitypackage
+        - VRQuestionnaireToolkit.unitypackage
+        - VRSTK_Multiplayer.unitypackage
 
 ### VRSTK-Einstellungen
 Nach dem Package-Import finden Sie in Ihrem Projekt den _„VRSTK“_ Ordner, in welchem sich Skripte, Presets, ActionAssets und Prefabs befinden, die Sie für verschiedene Funktionen nutzen können. Um die Controller eines HMDs mit OpenXR zu verwenden, wurden eigens dafür Preset angelegt, diese müssen nach dem Import aktiviert werden. Zu finden sind Sie in dem folgendem Assets-Ordner _„VRSTK/Scripts/VRIntegration“_. Es wurde sowohl für den Rechten- als auch für den Linken-Controller eins angelegt, mit den folgenden Bezeichnungen:
